@@ -2,69 +2,129 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>NexaDock: apps and games by Ajinkya Patil</title>
-  <meta name="description" content="OxiShell, OxiDeck, Ice Suffering and WhisperWave: apps and games made by Ajinkya Patil.">
+  <meta name="description" content="OxiShell, OxiDeck, Ice Suffering and WhisperWave: apps and games made by Ajinkya Patil, owner of NexaDock.">
   <link rel="canonical" href="https://nexadock.in/">
+  <meta name="theme-color" content="#ff7a4a">
   <meta property="og:title" content="NexaDock">
-  <meta property="og:description" content="Apps and games made by Ajinkya Patil.">
+  <meta property="og:description" content="Apps and games, all in one dock. Made by Ajinkya Patil.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nexadock.in/">
-  <meta property="og:image" content="https://nexadock.in/assets/oxishell.webp">
+  <meta property="og:image" content="https://nexadock.in/assets/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/nexadock.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-  <header class="top">
-    <a class="brand" href="/"><img src="/assets/nexadock.svg" alt="" width="32" height="32">NexaDock</a>
-    <nav aria-label="Main">
-      <a href="/portfolio/">Portfolio</a>
-      <a href="https://github.com/Ajinkyasp99">GitHub</a>
-    </nav>
+<body data-world="home">
+  <div class="scenery" aria-hidden="true">
+    <div class="sun"></div>
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="none"><path class="far"></path><path class="mid"></path><path class="near"></path></svg>
+  </div>
+
+  <header>
+    <a class="brand" href="#home"><img src="/assets/nexadock.svg" alt="" width="34" height="34">NexaDock</a>
+    <details class="owner">
+      <summary aria-label="Ajinkya Patil, owner of NexaDock. Show contact details"><span><strong>Ajinkya Patil</strong>Owner of NexaDock</span><img src="/assets/owner.webp" alt="" width="48" height="48"></summary>
+      <div class="card">
+        <div class="who"><img src="/assets/owner.webp" alt="Portrait of Ajinkya Patil built from small characters" width="84" height="84"><p><strong>Ajinkya Patil</strong>Owner of NexaDock</p></div>
+        <p>Software Development Engineer 2 at CarbonMinus, Pune. I build backends, event pipelines and real-time systems, and I made everything in this dock.</p>
+        <ul>
+          <li><a href="mailto:ajinkyaspatil99@gmail.com"><b>Email</b><span>ajinkyaspatil99@gmail.com</span></a></li>
+          <li><a href="https://www.linkedin.com/in/ajinkya-patil-0a1136228"><b>LinkedIn</b><span>Ajinkya Patil</span></a></li>
+          <li><a href="https://github.com/Ajinkyasp99"><b>GitHub</b><span>Ajinkyasp99</span></a></li>
+        </ul>
+        <a class="cta" href="/portfolio/">See the portfolio</a>
+      </div>
+    </details>
   </header>
 
   <main>
-    <h1>Apps and games, all in one dock.</h1>
-    <p class="lead">Everything here is made by Ajinkya Patil. Pick one and open it.</p>
+    <section class="slide" id="home" data-world="home">
+      <div class="text">
+        <h1>Apps and games, all in one dock.</h1>
+        <p class="line">Made by Ajinkya Patil. Pick one below and step into its world.</p>
+        <a class="cta" href="#oxishell">Start with OxiShell</a>
+      </div>
+      <div class="art fan" aria-hidden="true">
+        <img src="/assets/whisperwave.webp" alt="" width="1600" height="1000">
+        <img src="/assets/ice-slope.webp" alt="" width="1424" height="890">
+        <img src="/assets/oxishell.webp" alt="" width="1600" height="1000">
+        <img class="phone" src="/assets/oxideck-phone.webp" alt="" width="720" height="1616">
+      </div>
+    </section>
 
-    <ul class="projects">
-      <li>
-        <a href="/oxishell/">
-          <img src="/assets/oxishell.webp" alt="OxiShell window with coding agents running in split panes" width="1600" height="1000">
-          <h2>OxiShell</h2>
-          <p>Run several coding agents at once, and always know which one is waiting for you.</p>
-          <span class="meta">Linux and macOS</span>
-        </a>
-      </li>
-      <li>
-        <a href="/Oxideck/">
-          <img src="/assets/oxideck.webp" alt="OxiDeck on a laptop, phone and tablet" width="1600" height="1000">
-          <h2>OxiDeck</h2>
-          <p>Your Linux laptop, Android phone and tablet, working as one deck.</p>
-          <span class="meta">Linux and Android</span>
-        </a>
-      </li>
-      <li>
-        <a href="/ice_suffering/">
-          <img src="/assets/ice.webp" alt="A fox riding a sled down a snowy mountain" width="1600" height="1000" loading="lazy">
-          <h2>Ice Suffering</h2>
-          <p>A 3D downhill game about a fox, a wooden sled and a mountain that never ends.</p>
-          <span class="meta">Play in your browser</span>
-        </a>
-      </li>
-      <li>
-        <a href="/whisperwave/">
-          <img src="/assets/whisperwave.webp" alt="WhisperWave sending a message as sound" width="1600" height="1000" loading="lazy">
-          <h2>WhisperWave</h2>
-          <p>Send text from one device to another as sound waves.</p>
-          <span class="meta">Runs in your browser</span>
-        </a>
-      </li>
-    </ul>
+    <section class="slide" id="oxishell" data-world="oxishell">
+      <div class="text">
+        <h2>OxiShell</h2>
+        <p class="line">Run several coding agents side by side, and always know which one is waiting for you.</p>
+        <p class="where">Linux and macOS</p>
+        <a class="cta" href="/oxishell/">Open OxiShell</a>
+      </div>
+      <div class="art"><img src="/assets/oxishell.webp" alt="OxiShell window with coding agents running in split panes" width="1600" height="1000"></div>
+    </section>
+
+    <section class="slide" id="oxideck" data-world="oxideck">
+      <div class="text">
+        <h2>OxiDeck</h2>
+        <p class="line">Your Linux laptop, Android phone and tablet, working as one deck.</p>
+        <p class="where">Linux and Android</p>
+        <a class="cta" href="/Oxideck/">Open OxiDeck</a>
+      </div>
+      <div class="art pair">
+        <img src="/assets/oxideck-tablet.webp" alt="OxiDeck on a tablet" width="1600" height="1000" loading="lazy">
+        <img class="phone" src="/assets/oxideck-phone.webp" alt="OxiDeck on a phone, asking to allow a command" width="720" height="1616" loading="lazy">
+      </div>
+    </section>
+
+    <section class="slide" id="ice-suffering" data-world="ice-suffering">
+      <div class="text">
+        <h2>Ice Suffering</h2>
+        <p class="line">An endless 3D downhill ride with a fox, a sled and a mountain that wants you gone.</p>
+        <p class="where">Play in your browser</p>
+        <a class="cta" href="/ice_suffering/">Play Ice Suffering</a>
+      </div>
+      <div class="art pair">
+        <img src="/assets/ice-slope.webp" alt="A fox riding a sled down an icy track" width="1424" height="890" loading="lazy">
+        <img class="phone" src="/assets/ice-lights.webp" alt="A rider jumping under the northern lights" width="540" height="960" loading="lazy">
+      </div>
+    </section>
+
+    <section class="slide" id="whisperwave" data-world="whisperwave">
+      <div class="text">
+        <h2>WhisperWave</h2>
+        <p class="line">Send text between two devices as sound. No <span class="keep">Wi-Fi</span>, no Bluetooth, no pairing.</p>
+        <p class="where">Runs in your browser</p>
+        <a class="cta" href="/whisperwave/">Open WhisperWave</a>
+      </div>
+      <div class="art"><img src="/assets/whisperwave.webp" alt="WhisperWave receiving a message as sound" width="1600" height="1000"></div>
+    </section>
+
+    <section class="slide" id="portfolio" data-world="portfolio">
+      <div class="text">
+        <h2>Portfolio</h2>
+        <p class="line">The person behind all of this: backends, event pipelines and real-time systems.</p>
+        <p class="where">Ajinkya Patil, owner of NexaDock</p>
+        <a class="cta" href="/portfolio/">See the portfolio</a>
+      </div>
+      <div class="art poster"><img src="/assets/portrait.webp" alt="Portrait of Ajinkya Patil built from thousands of code characters" width="1100" height="1090" loading="lazy"></div>
+    </section>
   </main>
 
-  <footer>
-    <p>Also here: <a href="/travelLab/">TravelTestLab</a>, a practice site for Selenium testing.</p>
-  </footer>
+  <nav aria-label="Projects">
+    <div class="dock">
+      <a href="#oxishell" aria-label="OxiShell"><img src="/assets/icons/oxishell.svg" alt="" width="60" height="60"><span>OxiShell</span></a>
+      <a href="#oxideck" aria-label="OxiDeck"><img src="/assets/icons/oxideck.svg" alt="" width="60" height="60"><span>OxiDeck</span></a>
+      <a href="#ice-suffering" aria-label="Ice Suffering"><img class="tile" src="/assets/icons/ice.png" alt="" width="60" height="60"><span>Ice Suffering</span></a>
+      <a href="#whisperwave" aria-label="WhisperWave"><img src="/assets/icons/whisperwave.svg" alt="" width="60" height="60"><span>WhisperWave</span></a>
+      <a href="#portfolio" aria-label="Portfolio"><img src="/assets/icons/portfolio.svg" alt="" width="60" height="60"><span>Portfolio</span></a>
+    </div>
+  </nav>
+  <p class="spoken" aria-live="polite"></p>
+  <script src="/script.js"></script>
 </body>
 </html>
