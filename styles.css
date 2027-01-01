@@ -1,0 +1,22 @@
+@font-face { font-family: Geist; src: url(/assets/geist-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --bg: #e9eff2; --ink: #10263a; --soft: #48606f; --line: #c3d0d7; --signal: #c23f14; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0c1a27; --ink: #eaf1f5; --soft: #a3b6c2; --line: #28404f; --signal: #ff8a63; } }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1180px; padding: 0 clamp(18px, 4vw, 40px); background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.55 Geist, system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--signal); outline-offset: 5px; border-radius: 6px; }
+.top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding: 22px 0; }
+.brand { display: flex; gap: 10px; align-items: center; font-weight: 650; font-size: 1.15rem; text-decoration: none; }
+nav { display: flex; gap: 24px; }
+h1 { max-width: 13ch; margin: clamp(40px, 8vw, 88px) 0 16px; font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1; letter-spacing: -.04em; font-weight: 700; text-wrap: balance; }
+.lead { margin: 0 0 clamp(36px, 6vw, 64px); color: var(--soft); font-size: 1.2rem; }
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(36px, 5vw, 60px) clamp(20px, 3vw, 36px); margin: 0; padding: 0; list-style: none; }
+.projects a { display: block; text-decoration: none; }
+.projects img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+h2 { margin: 18px 0 4px; font-size: 1.5rem; letter-spacing: -.02em; line-height: 1.2; }
+.projects a:hover h2 { text-decoration: underline; text-decoration-color: var(--signal); text-decoration-thickness: 3px; }
+.projects p { margin: 0 0 6px; max-width: 46ch; color: var(--soft); }
+.meta { color: var(--signal); font-size: .95rem; font-weight: 550; }
+footer { margin-top: 72px; padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--soft); }
+footer p { margin: 0; }
+@media (max-width: 680px) { .projects { grid-template-columns: 1fr; } }
